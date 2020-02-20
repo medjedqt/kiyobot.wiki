@@ -1,0 +1,25 @@
+## Getting Started
+
+To get a local copy up and running follow these simple example steps.
+
+### Prerequisites
+
+* [Python 3](python.org)
+
+### Installation
+
+1. Create a discord bot
+2. Clone the repo
+```sh
+git clone https://github.com/medjedqt/kiyobot.git
+```
+3. Install pip modules
+```sh
+pip install -r requirements.txt
+```
+4. Enter your bot token in `obot.py`
+```PY
+token = 'ENTER YOUR TOKEN';
+```
+
+
