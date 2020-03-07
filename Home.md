@@ -20,6 +20,7 @@ pip install -r requirements.txt
 4. Enter your bot token in `obot.py`
 ```PY
 token = 'ENTER YOUR TOKEN';
+dbkey = 'ENTER YOUR DANBOORU KEY'
 ```
 
 
