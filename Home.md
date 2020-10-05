@@ -5,22 +5,24 @@ To get a local copy up and running follow these simple example steps.
 ### Prerequisites
 
 * [Python 3](python.org)
+* [Discord bot token](https://discordapp.com/developers/applications)
+* [Danbooru account and API key](https://danbooru.donmai.us/profile)
+* [Youtube API key](https://cloud.google.com/)
 
 ### Installation
 
-1. Create a discord bot
-2. Clone the repo
+1. Clone the repo
 ```sh
 git clone https://github.com/medjedqt/kiyobot.git
 ```
-3. Install pip modules
+2. Install pip modules
 ```sh
 pip install -r requirements.txt
 ```
-4. Enter your bot token in `obot.py`
+3. Enter your bot token and danbooru key in `obot.py`
 ```PY
-token = 'ENTER YOUR TOKEN';
-dbkey = 'ENTER YOUR DANBOORU KEY'
+token = 'ENTER YOUR TOKEN'
+dbkey = 'YOUR DANBOORU KEY'
+dbname = 'YOUR DANBOORU USERNAME'
+ytclient = ytapi(api_key='YOUR YOUTUBE API KEY')
 ```
-
-
